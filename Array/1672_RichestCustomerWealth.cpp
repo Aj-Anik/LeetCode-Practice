@@ -1,4 +1,4 @@
-// LeetCode 167 - Richest Customer Wealth
+// LeetCode 1672 - Richest Customer Wealth
 class Solution {
 public:
     int maximumWealth(vector<vector<int>>& accounts) {

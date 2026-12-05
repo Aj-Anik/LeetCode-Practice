@@ -1,4 +1,4 @@
-// LeetCode 2369 - Minimum Number of Swaps to Make the String Balanced
+// LeetCode 1963 - Minimum Number of Swaps to Make the String Balanced
 class Solution {
 public:
     int minSwaps(string s) {

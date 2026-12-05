@@ -1,4 +1,4 @@
-// LeetCode 152 - Shuffle an Array
+// LeetCode 1470 - Shuffle the Array
 class Solution {
 public:
     vector<int> shuffle(vector<int>& nums, int n) {

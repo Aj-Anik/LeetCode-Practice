@@ -1,4 +1,4 @@
-// LeetCode 2015 - Build Array from Permutation
+// LeetCode 1920 - Build Array from Permutation
 class Solution {
 public:
     vector<int> buildArray(vector<int>& nums) {

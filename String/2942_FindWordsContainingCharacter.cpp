@@ -1,4 +1,4 @@
-// LeetCode 1844 - Find Words Containing Character
+// LeetCode 2942 - Find Words Containing Character
 class Solution {
 public:
     vector<int> findWordsContaining(vector<string>& words, char x) {

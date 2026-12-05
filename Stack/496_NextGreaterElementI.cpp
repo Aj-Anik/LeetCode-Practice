@@ -1,4 +1,4 @@
-// LeetCode 1015 - Next Greater Element I
+// LeetCode 496 - Next Greater Element I
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {

@@ -1,4 +1,4 @@
-// LeetCode 239 - Removing Stars From a String
+// LeetCode 2390 - Removing Stars From a String
 class Solution {
 public:
     string removeStars(string s) {
